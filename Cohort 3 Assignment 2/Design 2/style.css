@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    background-color: #0d0d0d;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+  }
+  a {
+    text-decoration: none;
+    color: #cccccc;
+  }
+  .site-header {
+    text-align: center;
+    padding: 50px 20px 30px;
+  } 
+  .site-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 6vw, 72px);
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #ffffff;
+  }
+  .header-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .divider-line {
+    width: 80px;
+    height: 1px;
+    background-color: #c8621a;
+  }
+  .divider-icon {
+    color: #c8621a;
+    font-size: 18px;
+  }
+  .drinks-section {
+    gap: 16px;    
+    display: flex;
+    padding: 30px 40px;
+    justify-content: center;
+  }
+  .drink-card {
+    position: relative;
+    background-color: #161616;
+    border: 1px solid #2a2a2a;
+    border-radius: 16px;
+    padding: 30px 20px 24px;
+    text-align: center;
+    flex: 1;
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .drink-card.active {
+    border: 1.5px solid #c8621a;
+    box-shadow: 0 0 30px rgba(200, 98, 26, 0.15);
+  }
+  .drink-card img {
+    width: 160px;
+    height: 240px;
+    object-fit: contain;
+    margin-bottom: 16px;
+  }
+  .drink-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .tagline {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+  .divider {
+    width: 30px;
+    height: 1px;
+    background-color: #555;
+    margin-bottom: 16px;
+  }
+  .price {
+    color: #c8621a;
+    font-size: 22px;
+    font-weight: 600;
+  }
+  .badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background-color: rgba(200, 98, 26, 0.15);
+    border: 1px solid #c8621a;
+    color: #c8621a;
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+  .chefs-special {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 20px 40px;
+    background-color: #111111;
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid #222;
+    overflow: hidden;
+  }
+  .special-image {
+    flex-shrink: 0;
+    width: 280px;
+  }
+  .special-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  .special-label {
+    color: #c8621a;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+  .special-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 3vw, 42px);
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+  .special-sub {
+    color: #aaa;
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+  .special-desc {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 460px;
+    margin-bottom: 28px;
+  }
+  .explore-btn {
+    background: transparent;
+    color: #c8621a;
+    border: 1px solid #c8621a;
+    padding: 12px 28px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+  }
+  .explore-btn:hover {
+    background-color: rgba(200, 98, 26, 0.15);
+  }
+  .site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 40px;
+    border-top: 1px solid #222;
+    margin-top: 40px;
+    color: #666;
+    font-size: 13px;
+  }
+  .footer-nav {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    color: #888;
+  }
+  .footer-nav a:hover {
+    color: #fff;
+  }
+  .dot {
+    color: #444;
+  }
+  .social-icons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #888;
+  }
+  .follow-text {
+    margin-right: 4px;
+  }
+  .social-icon {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #aaa;
+    text-decoration: none;
+    transition: border-color 0.2s;
+  }
+  .social-icon:hover {
+    border-color: #c8621a;
+    color: #c8621a;
+  }
+
